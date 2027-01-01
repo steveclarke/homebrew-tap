@@ -1,6 +1,6 @@
 cask "gander" do
-  version "0.1.46"
-  sha256 "c0b1c73810386f7f33cf24da4ac68d64ce7db83e43af5ebaba2eaac8b17da3a2"
+  version "0.1.47"
+  sha256 "fe7c169734e27ab275816de6f7194950b9c728b6bf488f5a656e38c4395443bf"
 
   url "https://github.com/steveclarke/gander/releases/download/v#{version}/Gander-#{version}-arm64.dmg"
   name "Gander"
